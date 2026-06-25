@@ -128,11 +128,7 @@ The project demonstrates:
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://linkedin.com/in/rishabh-singh-87bb68261)
-
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:rishabhsingh9702@gmail.com)
-
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/Rishabh61661499)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://linkedin.com/in/rishabh-singh-87bb68261)[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:rishabhsingh9702@gmail.com)[![X](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/Rishabh61661499)
 
 ---
 
